@@ -40,3 +40,13 @@
   frame();
   if (reduce) addEventListener('pointermove', () => requestAnimationFrame(frame));
 })();
+
+// gentle parallax for the hero patchwork
+(() => {
+  const hw = document.querySelector('.hero-wrap');
+  if (!hw || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  addEventListener('pointermove', e => {
+    hw.style.setProperty('--mx', (e.clientX / innerWidth - .5) * 2);
+    hw.style.setProperty('--my', (e.clientY / innerHeight - .5) * 2);
+  });
+})();
