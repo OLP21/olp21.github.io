@@ -141,3 +141,20 @@ nav .links a.nl { padding: 7px 8px; }
 #lang { margin-left: 30px; position: relative; }
 #lang::before { content: ""; position: absolute; left: -16px; top: 15%; height: 70%; border-left: 1px solid var(--line); }
 nav.top { padding-right: 32px; }
+
+/* phone layout: one-line name, compact icons, language button always visible */
+@media (max-width: 720px) {
+  nav.top { padding: 8px 10px; gap: 6px; }
+  .brand { white-space: nowrap; font-size: 16px; flex: none; }
+  nav .links { gap: 0; flex-wrap: nowrap; }
+  nav .links a.nl { padding: 6px 5px; }
+  nav .links a.nl svg { width: 19px; height: 19px; }
+  #lang { margin-left: 12px; padding: 3px 7px; flex: none; }
+  #lang::before { left: -7px; }
+  .lbl { display: none; }
+  .hero-wrap { padding: 36px 0 32px; }
+  .photo { width: 130px; height: 130px; }
+  .headline { font-size: 17px; }
+  .status { font-size: 14.5px; }
+}
+@media (max-width: 360px) { .brand { font-size: 14px; } nav .links a.nl { padding: 6px 3px; } }
