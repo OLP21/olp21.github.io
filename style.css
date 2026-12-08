@@ -115,3 +115,10 @@ html { background: var(--bg); }
 .facts b { color: var(--acc); font-weight: 700; }
 .btn.kit { display: inline-block; }
 @media (max-width: 720px) { .facts div { grid-template-columns: 1fr; gap: 2px; } }
+
+nav .links a.nl { display: inline-flex; align-items: center; gap: 6px; padding: 5px 8px; border-radius: 6px; transition: background .15s, color .15s; }
+nav .links a.nl svg { width: 17px; height: 17px; color: var(--acc); flex: none; }
+nav .links a.nl:hover { background: var(--soft); color: var(--acc); }
+nav .links { gap: 4px; }
+@media (max-width: 1100px) { nav .links a.nl .lbl { display: none; } nav .links a.nl svg { width: 20px; height: 20px; } }
+@media (max-width: 720px) { nav .links a.nl { display: inline-flex !important; padding: 4px; } .marquee { display: none; } }
