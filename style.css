@@ -56,3 +56,13 @@ footer { text-align: center; color: var(--muted); font-size: 14px; padding: 24px
   .skills b { display: block; }
   .row { flex-direction: column; gap: 0; }
 }
+
+.icons { display: flex; gap: 12px; }
+.ico { width: 46px; height: 46px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  color: var(--acc); border: 1.5px solid var(--acc); transition: transform .15s, background .15s, color .15s; }
+.ico:hover { background: var(--acc); color: #fff; transform: translateY(-2px); }
+.ico.primary { background: var(--acc); color: #fff; }
+.ico.primary:hover { filter: brightness(1.12); }
+.card img[src$=".svg"] { height: 190px; object-fit: contain; background: #f3f8f4; }
+.mail { margin-top: 10px; font-size: 15px; }
+@media (max-width: 720px) { .icons { justify-content: center; } }
