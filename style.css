@@ -63,7 +63,8 @@ footer { text-align: center; color: var(--muted); font-size: 14px; padding: 24px
 .ico:hover { background: var(--acc); color: #fff; transform: translateY(-2px); }
 .ico.primary { background: var(--acc); color: #fff; }
 .ico.primary:hover { filter: brightness(1.12); }
-.card img[src$=".svg"] { height: 190px; object-fit: contain; background: #f3f8f4; }
+.card img.shot { height: 200px; object-fit: cover; object-position: top left; }
+.card img.fig { height: 200px; object-fit: contain; background: #fff; padding: 8px; }
 .mail { margin-top: 10px; font-size: 15px; }
 @media (max-width: 720px) { .icons { justify-content: center; } }
 
@@ -72,3 +73,12 @@ body { background: transparent; }
 html { background: var(--bg); }
 .card, .hero, main section p, nav.top { position: relative; }
 .card { background: rgba(255,255,255,.94); }
+
+.marquee { flex: 1; overflow: hidden; margin: 0 28px; white-space: nowrap; font-style: italic; color: var(--acc); font-size: 15px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.marquee .track { display: inline-flex; animation: scroll 32s linear infinite; }
+.marquee .mq { padding-right: 0; }
+.marquee:hover .track { animation-play-state: paused; }
+@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee .track { animation: none; } }
+@media (max-width: 720px) { .marquee { margin: 0 10px; font-size: 13px; } }
