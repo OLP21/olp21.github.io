@@ -1,4 +1,4 @@
-:root { --acc: #2438A8; --navy: #141B5C; --ink: #0d0d0d; --muted: #6e6e80; --line: #ececf1; --bg: #fff; --soft: #f7f7f8; }
+:root { --acc: #2F4FD6; --navy: #1E36A8; --ink: #0d0d0d; --muted: #6e6e80; --line: #ececf1; --bg: #fff; --soft: #f7f7f8; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; font-family: Charter, 'Bitstream Charter', Georgia, serif; color: var(--ink); background: var(--bg); line-height: 1.55; font-size: 17px; }
@@ -84,11 +84,11 @@ html { background: var(--bg); }
 @media (max-width: 720px) { .marquee { margin: 0 10px; font-size: 13px; } }
 
 /* royal-blue hero panel (OpenAI-like neutral palette + bleu roi accent) */
-.hero-wrap { background: radial-gradient(ellipse 70% 90% at 50% 0%, #22309A 0%, #18216E 45%, #0F1440 100%); color: #fff; padding: 56px 0 48px; margin-bottom: 8px; }
+.hero-wrap { background: radial-gradient(ellipse 70% 100% at 50% 0%, #4A6CF0 0%, #3253D8 45%, #2440B8 100%); color: #fff; padding: 56px 0 48px; margin-bottom: 8px; }
 .hero-wrap .hero { margin: 0 auto; }
 .hero-wrap h1 { color: #fff; }
 .hero-wrap .headline { color: #e6e8f5; }
-.hero-wrap .status { color: #b7bde0; }
+.hero-wrap .status { color: #dfe5ff; }
 .hero-wrap .photo { border-color: rgba(255,255,255,.85); }
 .hero-wrap .ico { color: #fff; border-color: rgba(255,255,255,.7); }
 .hero-wrap .ico:hover { background: #fff; color: var(--navy); }
