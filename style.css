@@ -132,3 +132,9 @@ nav .links a.nl { padding: 7px; }
   padding: 5px 9px; border-radius: 6px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s, transform .15s; z-index: 20; }
 a:hover > .lbl, a:focus-visible > .lbl { opacity: 1; transform: translate(-50%, 0); }
 .hero-wrap .lbl { background: #fff; color: var(--ink); }
+
+/* narrower tagline, more air around the menu icons */
+.marquee { flex: 0 1 460px; max-width: 38vw; margin: 0 auto; }
+nav .links { gap: 10px; }
+nav .links a.nl { padding: 7px 8px; }
+#lang { margin-left: 14px; padding: 4px 10px; }
