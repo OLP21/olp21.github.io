@@ -1,6 +1,8 @@
 // "Attention field": a dot grid; dots near the cursor light up, grow and lean toward it
 // (strength = attention-like gaussian falloff). No connecting lines. Subtle, readable, cheap.
 (() => {
+  const touchOnly = matchMedia('(hover: none), (pointer: coarse)').matches;
+  if (touchOnly) return;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const c = document.createElement('canvas');
   c.id = 'bg'; document.body.prepend(c);
@@ -44,7 +46,7 @@
 // gentle parallax for the hero patchwork
 (() => {
   const hw = document.querySelector('.hero-wrap');
-  if (!hw || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!hw || matchMedia('(prefers-reduced-motion: reduce)').matches || matchMedia('(hover: none), (pointer: coarse)').matches) return;
   addEventListener('pointermove', e => {
     hw.style.setProperty('--mx', (e.clientX / innerWidth - .5) * 2);
     hw.style.setProperty('--my', (e.clientY / innerHeight - .5) * 2);
