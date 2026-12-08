@@ -66,3 +66,9 @@ footer { text-align: center; color: var(--muted); font-size: 14px; padding: 24px
 .card img[src$=".svg"] { height: 190px; object-fit: contain; background: #f3f8f4; }
 .mail { margin-top: 10px; font-size: 15px; }
 @media (max-width: 720px) { .icons { justify-content: center; } }
+
+#bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+body { background: transparent; }
+html { background: var(--bg); }
+.card, .hero, main section p, nav.top { position: relative; }
+.card { background: rgba(255,255,255,.94); }
