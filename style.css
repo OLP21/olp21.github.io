@@ -138,3 +138,6 @@ a:hover > .lbl, a:focus-visible > .lbl { opacity: 1; transform: translate(-50%, 
 nav .links { gap: 10px; }
 nav .links a.nl { padding: 7px 8px; }
 #lang { margin-left: 14px; padding: 4px 10px; }
+#lang { margin-left: 30px; position: relative; }
+#lang::before { content: ""; position: absolute; left: -16px; top: 15%; height: 70%; border-left: 1px solid var(--line); }
+nav.top { padding-right: 32px; }
