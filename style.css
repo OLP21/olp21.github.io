@@ -107,3 +107,11 @@ html { background: var(--bg); }
 .deco .code { font-family: Menlo, 'SF Mono', Consolas, monospace; white-space: nowrap; letter-spacing: .3px; }
 @media (max-width: 720px) { .deco .d { opacity: .1 !important; } .deco .code { display: none; } }
 @media (prefers-reduced-motion: reduce) { .deco .d { transition: none; } }
+
+.facts { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin-bottom: 16px; }
+.facts div { display: grid; grid-template-columns: 200px 1fr; gap: 12px; padding: 10px 16px; border-bottom: 1px solid var(--line); background: rgba(255,255,255,.94); }
+.facts div:nth-child(even) { background: rgba(247,247,248,.94); }
+.facts div:last-child { border-bottom: 0; }
+.facts b { color: var(--acc); font-weight: 700; }
+.btn.kit { display: inline-block; }
+@media (max-width: 720px) { .facts div { grid-template-columns: 1fr; gap: 2px; } }
