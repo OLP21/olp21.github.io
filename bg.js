@@ -5,7 +5,7 @@
   const c = document.createElement('canvas');
   c.id = 'bg'; document.body.prepend(c);
   const ctx = c.getContext('2d');
-  const ACC = [27, 127, 59];
+  const ACC = [36, 56, 168];
   const GAP = 28, RADIUS = 170;
   let W, H, dpr, dots = [], mouse = { x: -999, y: -999 }, cur = { x: -999, y: -999 }, t = 0;
 
